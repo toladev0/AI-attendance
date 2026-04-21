@@ -1,0 +1,10 @@
+streamlit
+opencv-python
+numpy
+pandas
+Pillow
+openpyxl
+deepface
+tensorflow==2.15.0
+keras==2.15.0
+tf-keras
